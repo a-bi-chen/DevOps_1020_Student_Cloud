@@ -4,3 +4,5 @@ evidence/** -text -whitespace
 docs/final/*.pdf -text
 docs/final/*.docx -text
 docs/final/*.pptx -text
+
+docs/final/MANIFEST.sha256 -text
