@@ -6,6 +6,24 @@
 
 `main` 是本组 E8–E14 的统一验收版本：E8–E10 教学代码与四人个人测试（14 项）、E11–E12 轨道内集成、E13–E14 交叉测试与候选发布，以及各阶段四人个人材料均已归档。E11–E12 与 E13–E14 的个人报告见 `docs/students/<学号>/e11-e12/`、`docs/students/<学号>/e13-e14/`；团队级结果、B09 签收与候选发布记录见 `docs/reports/` 和 `docs/students/241880375/e13-e14/`。
 
+## 期末项目交付（P9，2026-12-01）
+
+期末报告、20 分钟汇报和过程证据已归档。报告基于 `main` = `d2be8c5cc191088d1213259a5ba4f3d5eecb22c4`（PR #37 合并后）；该提交上四套 GitHub Actions 同一轮均为 `success`。
+
+| 交付物 | 位置 |
+|---|---|
+| 期末报告 PDF / DOCX，13 页 | `docs/final/A09-E5-E14期末项目报告.pdf`、`.docx` |
+| 20 分钟汇报 PDF / PPTX，15 页 | `docs/final/A09-E5-E14期末项目汇报.pdf`、`.pptx` |
+| 汇报讲稿、AI_USAGE、证据索引 | `docs/final/` |
+| 四名组员完成情况核对 | `docs/final/期末完成情况核对.md` |
+| 2026-11-30 微服务四场景证据 | `evidence/final/microservices-live-241880375-20261130.tar.gz` |
+| 2026-11-30 测试复跑（48 项） | `evidence/final/final-verify-20261130/` |
+| GitHub API 快照 | `evidence/final/github-evidence.json` |
+
+2026-11-30 在云服务器 `main` 克隆上复跑：E11–E12 17 项、E13–E14 10 项、E7 oracle 6 项、E8–E10 15 项，合计 48 项通过；`run_lab.py build` 退出码 0。微服务证据包含正常、停机、恢复、超时四个场景，正常与恢复任务的依赖报告 SHA256 相同。B09 补充回归包已于 2026-11-25 取样核验（PR #37），不替换 2026-11-23 的原签收包。
+
+报告和汇报中保留了三项边界：Ruleset 只强制 `e7-a-quality-gate` 与 `e8e10-quality-gate`；B09 的 hello E3 未进入完整 DRAFT/MDFixer 修复链路；E14 与 Microservice_Lab 是单机 Compose 演示。以上均不作为“已完成”统计。
+
 ## 1. 组员与分支
 
 | 姓名 | 学号 | GitHub | E8–E10 分支 | E11–E12 分支 | E13–E14 分支 |
@@ -153,6 +171,7 @@ B09 已核对 A09 的 E12 交付，A09 侧也已按文件字节复核：
 | E14 四容器 | buildchecker / echecker / draft / mdfixer 四角色 `healthy`（仅绑定 `127.0.0.1:18081–18084`）；固定样例五阶段成功、受控超时返回 `TIMEOUT`、恢复重跑成功 | `evidence/students/241880375/e13-e14/ci-e14-result.json` 与个人 E14 证据 |
 | `v0.9-rc` | 已发布并保持指向 `ee6f7da9568686c9f99ee937a223c7f77a5eb9e6`，后续文档/个人材料提交未移动标签 | <https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/releases/tag/v0.9-rc> |
 | B09 签收复核（2026-11-24） | 四分片重组包 154,556,278 字节、SHA256 `1a1419b6…ba33`；包内 CRLF 清单规范化后 17/17 通过；修复 bundle 校验通过；Secret 全量扫描 1109 个文件 0 命中 | `evidence/students/241880375/e13-e14/b09-signoff-verify-20261124/` |
+| B09 补充回归取样核验（2026-11-25） | 包 22,261,646 字节、SHA256 `23753210…abe89`；被测提交 `298ff136…`；C1 `SUCCEEDED`（153 个产物）、C2 `STALE_REPORT`、C3 `ARTIFACT_HASH_MISMATCH`、恢复 `SUCCEEDED` | `evidence/students/241880375/e13-e14/b09-regression-verify-20261125/`，PR #37 |
 
 ### 6.2 四名组员贡献
 
@@ -173,6 +192,7 @@ B09 已核对 A09 的 E12 交付，A09 侧也已按文件字节复核：
 | 四人个人报告、ADR、AI 使用与证据索引 | `docs/students/<学号>/e13-e14/` |
 | 按学号归档的原始证据 | `evidence/students/<学号>/e13-e14/` |
 | B09 签收复核证据（2026-11-24） | `evidence/students/241880375/e13-e14/b09-signoff-verify-20261124/` |
+| B09 补充回归取样核验（2026-11-25） | `evidence/students/241880375/e13-e14/b09-regression-verify-20261125/` |
 | E13 适配入口说明 | `labs/e13/README.md` |
 
 ## 7. 交付物与全量检查
@@ -186,6 +206,11 @@ B09 已核对 A09 的 E12 交付，A09 侧也已按文件字节复核：
 - [x] E14 四容器固定样例、受控超时与恢复，`v0.9-rc` 发布且标签未移动
 - [x] 四人 E13–E14 个人报告、ADR、AI_USAGE、个人测试与证据归档
 - [x] 2026-11-24 B09 签收回执独立复核（`evidence/students/241880375/e13-e14/b09-signoff-verify-20261124/`）
+- [x] 2026-11-25 B09 补充回归包取样核验（`evidence/students/241880375/e13-e14/b09-regression-verify-20261125/`，PR #37）
+- [x] 期末报告 PDF/DOCX、20 分钟汇报 PPTX/PDF、讲稿（`docs/final/`）
+- [x] 2026-11-30 微服务正常/停机/恢复/超时四场景（`evidence/final/`）
+- [x] 2026-11-30 云服务器 48 项测试复跑（E11–E12 17、E13–E14 10、E7 6、E8–E10 15）
+- [x] 四名组员期末完成情况核对（`docs/final/期末完成情况核对.md`）
 - [x] 归档全量检查：`docs/reports/A09-E11-E12-audit.md` / `.json`
 - [x] 本地提交包：由 `scripts/build_submission_package.py` 生成
 
@@ -214,6 +239,8 @@ P5 配置快照：`ci/A-main-protection.json`；P6 基础设施证据：`evidenc
 
 | 内容 | 位置 |
 |---|---|
+| 期末报告、汇报、讲稿与证据索引 | `docs/final/` |
+| 期末完成情况核对 | `docs/final/期末完成情况核对.md` |
 | E8–E10 目标与概述 | `docs/E8-E10-overview.md` |
 | E8–E10 教学实现与测试 | `labs/e8e10/README.md` |
 | E11–E12 个人材料 | `docs/students/<学号>/e11-e12/` |
