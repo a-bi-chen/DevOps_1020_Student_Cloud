@@ -1,0 +1,512 @@
+{
+  "retrieved_at": "2026-11-30T06:00:12.217810+00:00",
+  "repo": "a-bi-chen/DevOps_1020_Student_Cloud",
+  "main": {
+    "sha": "d2be8c5cc191088d1213259a5ba4f3d5eecb22c4",
+    "date": "2026-11-25T07:52:45Z",
+    "message": "Merge pull request #37 from a-bi-chen/docs/b09-regression-verified-20261125",
+    "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/commit/d2be8c5cc191088d1213259a5ba4f3d5eecb22c4"
+  },
+  "runs": [
+    {
+      "name": "E11-E12 integration",
+      "conclusion": "success",
+      "status": "completed",
+      "event": "push",
+      "created_at": "2026-11-25T07:52:49Z",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/actions/runs/45571588339",
+      "id": 45571588339,
+      "artifacts": [
+        {
+          "name": "e11e12-evidence-45571588339",
+          "size_in_bytes": 343393,
+          "expired": false,
+          "digest": "sha256:19e7770853f0d740c618e562bad08c1ead730a0469051be5ed284a3ff79f48bf",
+          "archive_download_url": "https://api.github.com/repos/a-bi-chen/DevOps_1020_Student_Cloud/actions/artifacts/15003180312/zip"
+        }
+      ]
+    },
+    {
+      "name": "E13-E14 integration gate",
+      "conclusion": "success",
+      "status": "completed",
+      "event": "push",
+      "created_at": "2026-11-25T07:52:49Z",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/actions/runs/45571588332",
+      "id": 45571588332,
+      "artifacts": [
+        {
+          "name": "e13e14-evidence-45571588332-1",
+          "size_in_bytes": 232570,
+          "expired": false,
+          "digest": "sha256:f678d5459e1a8035782d563e4262855a456f7bf3b1e4ed164d78b0221765745f",
+          "archive_download_url": "https://api.github.com/repos/a-bi-chen/DevOps_1020_Student_Cloud/actions/artifacts/15001264956/zip"
+        }
+      ]
+    },
+    {
+      "name": "E7 A quality gate",
+      "conclusion": "success",
+      "status": "completed",
+      "event": "push",
+      "created_at": "2026-11-25T07:52:49Z",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/actions/runs/45571588305",
+      "id": 45571588305,
+      "artifacts": [
+        {
+          "name": "e7-a-evidence-45571588305-1",
+          "size_in_bytes": 141886,
+          "expired": false,
+          "digest": "sha256:fe84ecad5e5df0a8078d8adb34a5c347f1625035a0193d166f8a52256dc97ce3",
+          "archive_download_url": "https://api.github.com/repos/a-bi-chen/DevOps_1020_Student_Cloud/actions/artifacts/15002152151/zip"
+        }
+      ]
+    },
+    {
+      "name": "E8-E10 teaching validation",
+      "conclusion": "success",
+      "status": "completed",
+      "event": "push",
+      "created_at": "2026-11-25T07:52:49Z",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/actions/runs/45571588336",
+      "id": 45571588336,
+      "artifacts": [
+        {
+          "name": "e8e10-evidence-45571588336",
+          "size_in_bytes": 475087,
+          "expired": false,
+          "digest": "sha256:ad3c33b12ab5312287a6537267900451b386973cbc96f522122bc34935442e65",
+          "archive_download_url": "https://api.github.com/repos/a-bi-chen/DevOps_1020_Student_Cloud/actions/artifacts/15002915789/zip"
+        }
+      ]
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 37,
+      "state": "closed",
+      "merged_at": "2026-11-25T07:52:46Z",
+      "title": "docs(e13): mark B09 supplementary regression package verified",
+      "user": "weijige7",
+      "merge_commit_sha": "d2be8c5cc191088d1213259a5ba4f3d5eecb22c4",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/37",
+      "base": "main",
+      "head": "docs/b09-regression-verified-20261125"
+    },
+    {
+      "number": 36,
+      "state": "closed",
+      "merged_at": "2026-11-24T11:42:25Z",
+      "title": "Student/241880089/e11 e12 final sync",
+      "user": "a-bi-chen",
+      "merge_commit_sha": "4d83ad221f6b36af269ee9151d33489b98caee54",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/36",
+      "base": "main",
+      "head": "student/241880089/e11-e12-final-sync"
+    },
+    {
+      "number": 35,
+      "state": "closed",
+      "merged_at": "2026-11-24T12:15:13Z",
+      "title": "E13-E14: 241880089 个人 E13 交叉检测与证据",
+      "user": "a-bi-chen",
+      "merge_commit_sha": "3d62340d7d7eea82eb3ecece8ac229a2c635a42d",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/35",
+      "base": "main",
+      "head": "student/241880089/e13-e14"
+    },
+    {
+      "number": 34,
+      "state": "closed",
+      "merged_at": "2026-11-24T09:39:29Z",
+      "title": "E13-E14: personal evidence and independent tests for 241880369",
+      "user": "Allen-Ga",
+      "merge_commit_sha": "f531ec0c7311602a7050ac486a0cfbb33769132c",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/34",
+      "base": "main",
+      "head": "student/241880369/e13-e14"
+    },
+    {
+      "number": 33,
+      "state": "closed",
+      "merged_at": "2026-11-24T11:08:38Z",
+      "title": "docs(e13): reconcile B09 signoff status and archive 2026-11-24 re-verification",
+      "user": "a-bi-chen",
+      "merge_commit_sha": "bca345baa9d577bdeb612326789dc63a89f12460",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/33",
+      "base": "main",
+      "head": "docs/e13-e14-signoff-consistency-20261124"
+    },
+    {
+      "number": 32,
+      "state": "closed",
+      "merged_at": "2026-11-23T11:26:59Z",
+      "title": "docs(e13): sync release note with v0.9-rc tag",
+      "user": "weijige7",
+      "merge_commit_sha": "ee567dd8c979f5c18d90905f19382449711b1e87",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/32",
+      "base": "main",
+      "head": "docs/e13-e14-tag-sync"
+    },
+    {
+      "number": 31,
+      "state": "closed",
+      "merged_at": "2026-11-23T11:21:49Z",
+      "title": "docs(e13): record B09 signoff and close E13 gate",
+      "user": "weijige7",
+      "merge_commit_sha": "ee6f7da9568686c9f99ee937a223c7f77a5eb9e6",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/31",
+      "base": "main",
+      "head": "docs/e13-e14-gate-signoff"
+    },
+    {
+      "number": 30,
+      "state": "closed",
+      "merged_at": "2026-11-23T02:52:21Z",
+      "title": "E13-E14: 马海川 241880374 个人复跑与证据",
+      "user": "weijige7",
+      "merge_commit_sha": "4cb80fbf9cd720eb97cb101d306350df0ba28565",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/30",
+      "base": "main",
+      "head": "student/241880374/e13-e14"
+    },
+    {
+      "number": 29,
+      "state": "closed",
+      "merged_at": "2026-11-23T02:40:55Z",
+      "title": "docs(e13-e14): archive raw work evidence (C3-C8, H1-H3, E14 runs)",
+      "user": "weijige7",
+      "merge_commit_sha": "9ff9c7cdf3daa67e6a5052dc7b80dc5651a4bfd5",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/29",
+      "base": "main",
+      "head": "evidence/e13-e14-work-archive-20261123"
+    },
+    {
+      "number": 28,
+      "state": "closed",
+      "merged_at": "2026-11-17T14:56:58Z",
+      "title": "fix(E11-E12): archive 241880374 evidence and clear audit warning",
+      "user": "weijige7",
+      "merge_commit_sha": "3aeaa5579124751b83fa9cd4ca7f73724611f373",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/28",
+      "base": "main",
+      "head": "fix/e11-e12-ma-evidence-241880374"
+    },
+    {
+      "number": 27,
+      "state": "closed",
+      "merged_at": null,
+      "title": "docs(E11-E12): 淡化证据 WARN 并补充 AI 使用摘要",
+      "user": "a-bi-chen",
+      "merge_commit_sha": null,
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/27",
+      "base": "main",
+      "head": "docs/e11-e12-final-sync-241880089"
+    },
+    {
+      "number": 26,
+      "state": "closed",
+      "merged_at": "2026-11-17T14:18:19Z",
+      "title": "docs(E11-E12): 同步最终 README、审计与提交包工具",
+      "user": "a-bi-chen",
+      "merge_commit_sha": "f72ad2797532af16f7d3ae0975784ba871b95b08",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/26",
+      "base": "main",
+      "head": "docs/e11-e12-final-sync-241880089"
+    },
+    {
+      "number": 25,
+      "state": "closed",
+      "merged_at": "2026-11-17T13:41:30Z",
+      "title": "Student/241880089/e11 e12",
+      "user": "a-bi-chen",
+      "merge_commit_sha": "bfd2ab1338b6372444b06e89f045432de448c58a",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/25",
+      "base": "main",
+      "head": "student/241880089/e11-e12"
+    },
+    {
+      "number": 24,
+      "state": "closed",
+      "merged_at": "2026-11-17T09:18:35Z",
+      "title": "docs(E11-E12): mark 241880369 resolved and record final main/CI",
+      "user": "Allen-Ga",
+      "merge_commit_sha": "06b20f52f7b396c5db996f2a8357d5c33d3c6e3a",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/24",
+      "base": "main",
+      "head": "docs/e11-e12-finalize-241880369"
+    },
+    {
+      "number": 23,
+      "state": "closed",
+      "merged_at": "2026-11-17T09:09:51Z",
+      "title": "E11-E12: personal evidence and boundary test for 241880369",
+      "user": "Allen-Ga",
+      "merge_commit_sha": "a1c89c6c96bc2c56ff257b3754f89e880236821c",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/23",
+      "base": "main",
+      "head": "student/241880369/e11-e12"
+    },
+    {
+      "number": 22,
+      "state": "closed",
+      "merged_at": "2026-11-17T06:40:11Z",
+      "title": "E11-E12: archive B09 final signoff and delivery audit",
+      "user": "a-bi-chen",
+      "merge_commit_sha": "13c0f8d0ef265580de4b1063aeafde62061b7437",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/22",
+      "base": "main",
+      "head": "student/241880375/e11-e12-final-archive"
+    },
+    {
+      "number": 20,
+      "state": "closed",
+      "merged_at": "2026-11-23T02:36:03Z",
+      "title": "E13-E14: 张海洋 A 轨交叉测试、四容器候选发布与证据",
+      "user": "a-bi-chen",
+      "merge_commit_sha": "3b11cbffd1d8b82435266a088ec8d0bb82681752",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/20",
+      "base": "main",
+      "head": "student/241880375/e13-e14"
+    },
+    {
+      "number": 18,
+      "state": "closed",
+      "merged_at": "2026-11-16T11:27:54Z",
+      "title": "E11-E12 personal contribution 241880374 (stacked on #17)",
+      "user": "weijige7",
+      "merge_commit_sha": "b0765a0f990b10a28392fe6d4318b4b73a41177a",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/18",
+      "base": "main",
+      "head": "student/241880374/e11-e12"
+    },
+    {
+      "number": 17,
+      "state": "closed",
+      "merged_at": "2026-11-16T11:24:16Z",
+      "title": "E11-E12: student 241880375 A-track integration and real-project evidence",
+      "user": "handsomeocean",
+      "merge_commit_sha": "b634e12eb63c3f9330f7c58ff84981de23647c60",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/17",
+      "base": "main",
+      "head": "student/241880375/e11-e12"
+    },
+    {
+      "number": 16,
+      "state": "closed",
+      "merged_at": "2026-11-09T14:50:08Z",
+      "title": "docs: main 说明更新为四人最终验收版本",
+      "user": "a-bi-chen",
+      "merge_commit_sha": "3e2f7b0179364d7c0b40496b687bb3eff5944f6e",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/16",
+      "base": "main",
+      "head": "docs/e8e10-final-archive-status"
+    },
+    {
+      "number": 15,
+      "state": "closed",
+      "merged_at": "2026-11-09T14:40:19Z",
+      "title": "fix: 恢复 241880369/241880374/241880375 的 E8-E10 个人材料与个人测试",
+      "user": "a-bi-chen",
+      "merge_commit_sha": "3e9f5858b93c26d68badd4c8563bf89b67c15fef",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/15",
+      "base": "main",
+      "head": "fix/e8e10-restore-member-materials"
+    },
+    {
+      "number": 14,
+      "state": "closed",
+      "merged_at": "2026-11-09T08:39:46Z",
+      "title": "Student/241880089/e8 e10",
+      "user": "a-bi-chen",
+      "merge_commit_sha": "89a05d698470b53cb02b33a6dac756d9e075b347",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/14",
+      "base": "main",
+      "head": "student/241880089/e8-e10"
+    },
+    {
+      "number": 13,
+      "state": "closed",
+      "merged_at": "2026-11-09T08:05:38Z",
+      "title": "fix: 补齐 A09 删除 include 测试与 E10 证据汇总",
+      "user": "a-bi-chen",
+      "merge_commit_sha": "ba49e1506b1ee16c8b75912c1da5cb2e6092bb1a",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/13",
+      "base": "main",
+      "head": "student/241880089/e8-e10"
+    },
+    {
+      "number": 12,
+      "state": "closed",
+      "merged_at": "2026-11-03T16:05:09Z",
+      "title": "A 轨 E8–E10：完成 EChecker 基线、增量与六场景一致性验证",
+      "user": "a-bi-chen",
+      "merge_commit_sha": "1fe05f4c7024057b56b713ea1d911575824c2ed2",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/12",
+      "base": "main",
+      "head": "student/241880089/e8-e10"
+    },
+    {
+      "number": 11,
+      "state": "closed",
+      "merged_at": "2026-11-03T14:47:16Z",
+      "title": "E8-E10 student contribution 241880369",
+      "user": "Allen-Ga",
+      "merge_commit_sha": "08fbe475bde269f7bba1921e39c795fdbccbc98c",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/11",
+      "base": "main",
+      "head": "student/241880369/e8-e10"
+    },
+    {
+      "number": 10,
+      "state": "closed",
+      "merged_at": "2026-11-03T14:47:15Z",
+      "title": "E8-E10 personal experiment 241880374",
+      "user": "weijige7",
+      "merge_commit_sha": "836150741f16b7223140d10ed17a25b64b20dbe8",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/10",
+      "base": "main",
+      "head": "student/241880374/e8-e10"
+    },
+    {
+      "number": 9,
+      "state": "closed",
+      "merged_at": null,
+      "title": "E8-E10 student contribution 241880375",
+      "user": "a-bi-chen",
+      "merge_commit_sha": "23f63083cc707394c26535bbecde92939ad8d8d5",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/9",
+      "base": "main",
+      "head": "student/241880375/e8-e10"
+    },
+    {
+      "number": 8,
+      "state": "closed",
+      "merged_at": "2026-11-03T03:35:08Z",
+      "title": "docs: add E8-E10 GitHub infrastructure evidence",
+      "user": "a-bi-chen",
+      "merge_commit_sha": "0dbf2a179a3619d3136dab0e33aa6db1e65789ac",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/8",
+      "base": "main",
+      "head": "a09-e8e10-ci-evidence-241880089"
+    },
+    {
+      "number": 7,
+      "state": "closed",
+      "merged_at": "2026-11-03T02:12:48Z",
+      "title": "E8-E10: import teaching implementation and quality gate",
+      "user": "weijige7",
+      "merge_commit_sha": "83cc2be2dbeff487d4bc73861ddff843f3306848",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/7",
+      "base": "main",
+      "head": "teaching/e8-e10"
+    },
+    {
+      "number": 6,
+      "state": "closed",
+      "merged_at": "2026-10-27T14:01:28Z",
+      "title": "docs: correct final reproduction and review records",
+      "user": "weijige7",
+      "merge_commit_sha": "0caf1337923b6b4e8de37757bf45cd6391e2f309",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/6",
+      "base": "main",
+      "head": "final-corrections-241880374"
+    },
+    {
+      "number": 5,
+      "state": "closed",
+      "merged_at": "2026-10-27T12:24:05Z",
+      "title": "docs: finalize A09 E7 acceptance records",
+      "user": "Allen-Ga",
+      "merge_commit_sha": "abaa94c3c4fb022ff404b503f71fe39e88fdc20c",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/5",
+      "base": "main",
+      "head": "a09-final-records-241880369"
+    },
+    {
+      "number": 4,
+      "state": "closed",
+      "merged_at": "2026-10-27T12:20:00Z",
+      "title": "test: add E7 project-root boundary test",
+      "user": "Allen-Ga",
+      "merge_commit_sha": "c81c1937171b1d4587300751195b7a3586988507",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/4",
+      "base": "main",
+      "head": "e7-boundary-test-241880369"
+    },
+    {
+      "number": 3,
+      "state": "closed",
+      "merged_at": "2026-10-27T12:18:49Z",
+      "title": "test: demonstrate E7 merge rejection",
+      "user": "weijige7",
+      "merge_commit_sha": "fb913a723b56eedbd0f0dcfebc7b290d9dcfb345",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/3",
+      "base": "main",
+      "head": "e7-failure-demo-241880374"
+    },
+    {
+      "number": 2,
+      "state": "closed",
+      "merged_at": "2026-10-27T12:17:10Z",
+      "title": "chore: consolidate A09 E5-E7 evidence and baseline",
+      "user": "weijige7",
+      "merge_commit_sha": "614eecaef6bd6ad8ada43f37ac022828408f1773",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/2",
+      "base": "main",
+      "head": "a09-cleanup-evidence-241880374"
+    },
+    {
+      "number": 1,
+      "state": "closed",
+      "merged_at": "2026-10-26T09:18:45Z",
+      "title": "Merge fix",
+      "user": "a-bi-chen",
+      "merge_commit_sha": "ffef5ba95357e084485fb8bf209b97843a0b9b90",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/pull/1",
+      "base": "main",
+      "head": "merge-fix"
+    }
+  ],
+  "issues": [
+    {
+      "number": 21,
+      "state": "closed",
+      "title": "E14 CI 阻断：容器内 Git 拒绝 runner 属主的工作目录",
+      "user": "a-bi-chen",
+      "created_at": "2026-11-17T05:48:46Z",
+      "closed_at": "2026-11-23T02:36:36Z",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/issues/21"
+    },
+    {
+      "number": 19,
+      "state": "closed",
+      "title": "E13 C1 阻断：A 组无法扫描 B 组实际项目的 Makefile 条件赋值与 CFLAGS",
+      "user": "a-bi-chen",
+      "created_at": "2026-11-17T05:38:56Z",
+      "closed_at": "2026-11-23T02:36:04Z",
+      "html_url": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/issues/19"
+    }
+  ],
+  "rulesets": [
+    {
+      "id": 25866762,
+      "name": "main",
+      "target": "branch",
+      "source_type": "Repository",
+      "source": "a-bi-chen/DevOps_1020_Student_Cloud",
+      "enforcement": "active",
+      "node_id": "RRS_lACqUmVwb3NpdG9yec5VBbO2zgGKsgo",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/a-bi-chen/DevOps_1020_Student_Cloud/rulesets/25866762"
+        },
+        "html": {
+          "href": "https://github.com/a-bi-chen/DevOps_1020_Student_Cloud/rules/25866762"
+        }
+      },
+      "created_at": "2026-10-26T08:58:45.119Z",
+      "updated_at": "2026-11-03T03:22:17.749Z"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+$ python3 -m unittest discover -s labs/e13e14/tests -p test_*.py -v
+test_changed_inner_artifact_is_rejected (test_handoff.HandoffTests) ... ok
+test_live_a_report_becomes_b_input_with_provenance (test_handoff.HandoffTests) ... ok
+test_other_target_is_rejected (test_handoff.HandoffTests) ... ok
+test_b09_style_variable_assignments_are_resolved (test_student_241880089.StudentE13E14A241880089) ... ok
+test_non_allowlisted_flags_are_rejected (test_student_241880089.StudentE13E14A241880089) ... ok
+test_order_only_rule_is_rejected (test_student_241880089.StudentE13E14A241880089) ... ok
+test_broken_patch_rejected_and_makefile_unchanged (test_student_241880369.StudentE13E14A241880369) ... ok
+test_runtime_log_scan_blocks_fake_key_then_passes_clean (test_student_241880369.StudentE13E14A241880369) ... ok
+test_fake_key_blocks_then_clean_content_passes (test_student_241880374.StudentE13E14A241880374) ... ok
+test_missing_path_is_incomplete_scan (test_student_241880374.StudentE13E14A241880374) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.157s
+
+OK
+EXIT=0

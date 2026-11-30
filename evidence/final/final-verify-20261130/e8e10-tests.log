@@ -1,0 +1,22 @@
+$ python3 -m unittest discover -s labs/e8e10 -p test_profile.py -v
+test_include_added_invalidates_cache (test_profile.ProfileTests) ... ok
+test_independent_known_edges (test_profile.ProfileTests) ... ok
+test_old_report_rejected (test_profile.ProfileTests) ... ok
+test_patch_preserves_redundant_dependency (test_profile.ProfileTests) ... ok
+test_unchanged_reuses_both_targets (test_profile.ProfileTests) ... ok
+test_unsafe_dependency_rejected (test_profile.ProfileTests) ... ok
+test_unsupported_configuration_rejected (test_profile.ProfileTests) ... ok
+test_transitive_include_matches_full_scan (test_profile.StudentE10A) ... ok
+test_unrelated_new_header_refreshes_and_matches_full_scan (test_profile.StudentE10A089) ... ok
+test_conditional_cflags_profile_is_supported_and_cached (test_profile.StudentE13A241880375) ... ok
+test_declaration_change_reuses_actual_graph (test_profile.StudentE8A) ... ok
+test_recipe_change_invalidates_cache (test_profile.StudentE8A089) ... ok
+test_include_inside_header_invalidates (test_profile.StudentE9A) ... ok
+test_macro_value_change_invalidates_without_graph_change (test_profile.StudentE9A089) ... ok
+test_removed_include_invalidates_and_resolves (test_profile.StudentE9A089RemovedInclude) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.382s
+
+OK
+EXIT=0

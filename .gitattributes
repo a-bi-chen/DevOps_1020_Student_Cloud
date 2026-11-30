@@ -1,3 +1,6 @@
 # Raw experiment evidence must remain byte-for-byte reproducible.
 # Generated Make databases and tool output can legitimately contain trailing spaces.
 evidence/** -text -whitespace
+docs/final/*.pdf -text
+docs/final/*.docx -text
+docs/final/*.pptx -text
